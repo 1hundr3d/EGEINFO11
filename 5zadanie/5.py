@@ -1,3 +1,4 @@
+# Задание 5
 otv = []
 for N in range(1, 1000):
     R = bin(N)[2:]
