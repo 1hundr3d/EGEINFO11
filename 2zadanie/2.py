@@ -1,3 +1,4 @@
+# Задание 2
 print("w x y z")
 for w in 0,1:
     for x in 0,1:
